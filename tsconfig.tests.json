@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": { "outFile": "dist/tests.bundle.js", "noEmit": false },
+  "files": [
+    "src/types/chrome.d.ts",
+    "src/enums/profile.ts",
+    "src/models/profile.ts",
+    "src/services/matching/field-matcher.ts",
+    "src/content/form-detector.ts",
+    "src/services/matching/value-resolver.ts",
+    "src/services/matching/autofill-policy.ts",
+    "src/services/crypto/vault-service.ts",
+    "tests/expose-tests.ts"
+  ]
+}
