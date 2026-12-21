@@ -1,0 +1,14 @@
+{
+  "name": "personal-autofill-assistant",
+  "version": "1.8.0",
+  "private": true,
+  "description": "A privacy-first, local-only Chrome Manifest V3 personal autofill assistant.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.popup.json && tsc -p tsconfig.dashboard.json && tsc -p tsconfig.content.json && node scripts/copy-assets.mjs",
+    "test": "tsc -p tsconfig.tests.json && node tests/run-tests.mjs",
+    "check": "tsc -p tsconfig.popup.json --noEmit false --outFile /tmp/paa-popup-check.js && tsc -p tsconfig.dashboard.json --noEmit false --outFile /tmp/paa-dashboard-check.js && tsc -p tsconfig.content.json --noEmit false --outFile /tmp/paa-content-check.js",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "devDependencies": { "typescript": "^5.8.3" }
+}
