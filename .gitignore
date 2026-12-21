@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.zip
+*.crx
+*.pem
+.env
+.env.*
+!.env.example
+*.local.json
+profile.local.ts
+profile.local.json
+backups/
